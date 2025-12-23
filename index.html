@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ClippyDo — Clipboard assistant for Windows</title>
+  <meta name="description" content="ClippyDo is a lightweight clipboard assistant for Windows: search and filter clipboard history, pick items fast, and stay in flow." />
+
+  <link rel="icon" href="favicon.ico" />
+  <link rel="apple-touch-icon" href="assets/img/icon-192.png" />
+  <link rel="manifest" href="site.webmanifest" />
+  <meta name="theme-color" content="#2563eb" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="ClippyDo — Clipboard assistant for Windows" />
+  <meta property="og:description" content="Search & filter clipboard history, pick items fast, and stay in flow." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/img/social-card.png" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header>
+    <div class="container">
+      <div class="nav">
+        <div class="brand">
+          <img src="assets/img/icon-64.png" alt="ClippyDo icon" />
+          <span>ClippyDo</span>
+        </div>
+        <nav class="navlinks" aria-label="Primary">
+          <a href="#features">Features</a>
+          <a href="#hotkeys">Hotkeys</a>
+          <a href="#privacy">Privacy</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <div style="display:flex; gap:10px; align-items:center;">
+          <a id="issuesLink" class="btn ghost" href="#">Report a bug</a>
+          <a id="downloadLink" class="btn primary" href="#">Download</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <div class="badge">Clipboard assistant for Windows • <span id="versionText">Early preview</span></div>
+          <h1>Find what you copied. Fast.</h1>
+          <p class="lead">
+            ClippyDo keeps your clipboard history at your fingertips: filter by type, search instantly,
+            and paste the right thing without breaking focus.
+          </p>
+
+          <div class="cta">
+            <a id="downloadLink2" class="btn primary" href="#">Download</a>
+            <a id="featureLink" class="btn" href="#">Request a feature</a>
+            <a id="docsLink" class="btn" href="#faq">Docs</a>
+          </div>
+          <div class="note">Tip: add a 👍 reaction to feature requests you want most.</div>
+
+          <div class="section" style="padding:22px 0 0;">
+            <div class="pills" aria-label="Highlights">
+              <span class="pill">Search</span>
+              <span class="pill">Filters</span>
+              <span class="pill">Hotkeys</span>
+              <span class="pill">Windows paths</span>
+              <span class="pill">URLs</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card screenshot">
+          <img src="assets/img/app-screenshot.png" alt="ClippyDo app screenshot" />
+          <div class="cap">Preview of the picker window. (More GIFs & screenshots coming.)</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <h2>What it helps you do</h2>
+      <p>Designed for quick retrieval, consistent shortcuts, and calm UI — especially when you’re in the middle of work.</p>
+
+      <div class="grid3">
+        <div class="card feature">
+          <h3>Instant filtering</h3>
+          <p>One-tap filters for common clipboard types (text, paths, URLs and more) so you can narrow results fast.</p>
+        </div>
+        <div class="card feature">
+          <h3>Keyboard-first flow</h3>
+          <p>Navigate, search, and paste without touching the mouse. Keep your hands on the keyboard.</p>
+        </div>
+        <div class="card feature">
+          <h3>Built for “real” clipboard items</h3>
+          <p>Recognizes structured content like Windows paths and URLs — great for dev workflows and daily ops.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="hotkeys" class="section">
+      <h2>Hotkeys</h2>
+      <p>These are placeholders — update them to match your app’s defaults (and show them in your onboarding later).</p>
+
+      <div class="split">
+        <div class="card list">
+          <h3 style="margin:0 0 8px;">Suggested defaults</h3>
+          <ul>
+            <li>Open picker: <span class="kbd">Ctrl</span> + <span class="kbd">Shift</span> + <span class="kbd">V</span></li>
+            <li>Search: just type</li>
+            <li>Paste selected: <span class="kbd">Enter</span></li>
+            <li>Close: <span class="kbd">Esc</span></li>
+            <li>Pin item: <span class="kbd">Ctrl</span> + <span class="kbd">P</span></li>
+          </ul>
+        </div>
+
+        <div class="card callout">
+          <h3 style="margin:0 0 8px;">Pro tip</h3>
+          <p style="margin:0; color:var(--muted);">
+            Keep hotkeys consistent across screens and add “press <span class="kbd">?</span> for help” in the picker
+            — users remember shortcuts faster when they can discover them on-demand.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="privacy" class="section">
+      <h2>Privacy</h2>
+      <p>Replace this text with your exact behavior. Here’s a safe default copy for many clipboard utilities:</p>
+
+      <div class="card list">
+        <ul>
+          <li><strong>Local-first:</strong> clipboard history is stored on your device.</li>
+          <li><strong>No tracking by default:</strong> the app does not collect personal clipboard contents for analytics.</li>
+          <li><strong>You control retention:</strong> configure history limits and clear items anytime.</li>
+        </ul>
+        <p class="small" style="margin-top:12px;">
+          Note: if you do collect telemetry/crash reports, describe what you collect, why, and how users can opt out.
+        </p>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <h2>FAQ</h2>
+
+      <div class="split">
+        <div class="card list">
+          <h3 style="margin:0 0 8px;">Where do I download ClippyDo?</h3>
+          <p class="small">Use the Download button (wire it to your Releases, Store listing, or installer link).</p>
+
+          <h3 style="margin:14px 0 8px;">How do I report bugs or request features?</h3>
+          <p class="small">Use the “Report a bug” / “Request a feature” buttons. Please include steps to reproduce and your Windows version.</p>
+
+          <h3 style="margin:14px 0 8px;">Can I vote on features?</h3>
+          <p class="small">Yes — add a 👍 reaction to the feature request issue you want most.</p>
+        </div>
+
+        <div class="card list">
+          <h3 style="margin:0 0 8px;">Troubleshooting</h3>
+          <ul>
+            <li>If the picker doesn’t show: check global hotkey conflicts.</li>
+            <li>If items are missing: confirm clipboard history permissions and retention settings.</li>
+            <li>If the app feels slow: reduce history size and disable heavy previews.</li>
+          </ul>
+
+          <p class="small" style="margin-top:12px;">
+            Add real troubleshooting steps once you publish your first FAQs.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="card callout">
+        <h2 style="margin:0 0 6px;">Next: drop in your GIFs</h2>
+        <p style="margin:0; color:var(--muted);">
+          Put animated demos and screenshots into <span class="kbd">assets/img/</span> and update the hero + feature cards.
+          This site is intentionally simple so it’s easy to maintain.
+        </p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="row">
+        <div>
+          <strong>ClippyDo</strong><br />
+          Clipboard assistant for Windows.
+        </div>
+        <div class="pills" aria-label="Links">
+          <a class="pill" id="issuesLink2" href="#">Bug tracker</a>
+          <a class="pill" id="featureLink2" href="#">Feature requests</a>
+        </div>
+      </div>
+      <div style="margin-top:10px;">
+        © <span id="year"></span> ClippyDo. Built with static HTML for GitHub Pages.
+      </div>
+    </footer>
+  </main>
+
+  <script src="assets/js/main.js"></script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    const f2 = document.getElementById("featureLink2");
+    if (f2) f2.href = (window.CONFIG && window.CONFIG.featureUrl) || document.getElementById("featureLink").href || "#";
+  </script>
+</body>
+</html>
